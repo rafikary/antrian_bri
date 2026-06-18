@@ -1,0 +1,56 @@
+:root{
+	--color1-1: #0047a4;
+	--color1-2: #003794;
+	--color1-3: #002584;
+	--color2-1: #f86a1a;
+	--color2-2: #e45707;
+	--color2-3: #b94301;
+	--bg1-1: #DDDDDD;/*DDDDDD*/
+	--bg1-2: #CCCCCC;/*CCCCCC*/
+	--bg2-1: #101010;/*101010 & 003794*/
+	--bg2-2: #202020;/*202020 & 002584*/
+	--durasi : 40s;
+	--durasi-antrian : 0.5s;
+	--durasi-notif : 1s;
+}
+
+.bg-blue{
+    background-color: var(--color1-1);
+}
+.bg-orange{
+	background-color: #e45707;
+}
+#head_kurs_table tr th{
+	color: white; 
+	border: 2px solid grey;
+	text-align: center;
+	height: 50px;
+	width: 100px;
+	font-weight: bold;
+	background-color:var(--color2-2)
+}
+#head_kurs_table tr th:first-child{
+	width: 100px;
+	max-width: 100px;
+}
+#table-container {
+	height: 85%;
+	overflow: scroll;
+	padding-bottom: 10px;
+	scrollbar-width: none; /* Firefox */
+}
+#table-container::-webkit-scrollbar {
+	display: none; /* Chrome, Safari, Opera */
+}
+
+.antrian-wrapper {
+	margin-top: 200px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.btn-antri{
+	font-size: 40px;
+	width: 200px;
+	height: 200px;
+}
